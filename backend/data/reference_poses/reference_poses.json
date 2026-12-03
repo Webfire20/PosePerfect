@@ -1,0 +1,2732 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Confident Portrait",
+    "category": "portrait",
+    "description": "Poised upright portrait stance with level shoulders, relaxed elbow curve, and centered head alignment.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.5,
+        "y": 0.16,
+        "z": -0.1,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.51,
+        "y": 0.145,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.52,
+        "y": 0.145,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.53,
+        "y": 0.146,
+        "z": -0.105,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.49,
+        "y": 0.145,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.48,
+        "y": 0.145,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.47,
+        "y": 0.146,
+        "z": -0.105,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.544,
+        "y": 0.155,
+        "z": -0.07,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.456,
+        "y": 0.155,
+        "z": -0.07,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.515,
+        "y": 0.18,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.485,
+        "y": 0.18,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.595,
+        "y": 0.27,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.405,
+        "y": 0.27,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.648,
+        "y": 0.398,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.352,
+        "y": 0.398,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.608,
+        "y": 0.515,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.392,
+        "y": 0.515,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.608,
+        "y": 0.5484,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.392,
+        "y": 0.5484,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.5992,
+        "y": 0.55274,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.4008,
+        "y": 0.55274,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.5932,
+        "y": 0.53404,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.4068,
+        "y": 0.53404,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.56,
+        "y": 0.53,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.44,
+        "y": 0.53,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.565,
+        "y": 0.72,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.435,
+        "y": 0.72,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.565,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.435,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.561,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.439,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.577,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.423,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Three-Quarter Editorial Portrait",
+    "category": "portrait",
+    "description": "Subtle three-quarter upper-body turn with one forearm gently raised and tall vertical spine alignment.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.495,
+        "y": 0.16,
+        "z": -0.12,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.505,
+        "y": 0.14537,
+        "z": -0.13,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.515,
+        "y": 0.14561,
+        "z": -0.13,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.525,
+        "y": 0.14686,
+        "z": -0.125,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.485,
+        "y": 0.14463,
+        "z": -0.13,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.475,
+        "y": 0.14439,
+        "z": -0.13,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.465,
+        "y": 0.14514,
+        "z": -0.125,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.539,
+        "y": 0.15622,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.451,
+        "y": 0.15378,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.51,
+        "y": 0.18049,
+        "z": -0.13,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.48,
+        "y": 0.17951,
+        "z": -0.13,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.585,
+        "y": 0.272,
+        "z": 0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.415,
+        "y": 0.268,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.64,
+        "y": 0.405,
+        "z": 0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.355,
+        "y": 0.395,
+        "z": -0.05,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.6,
+        "y": 0.51,
+        "z": -0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.43,
+        "y": 0.36,
+        "z": -0.1,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.6,
+        "y": 0.541,
+        "z": -0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.437,
+        "y": 0.363,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.5912,
+        "y": 0.5451,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.4465,
+        "y": 0.3643,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.5852,
+        "y": 0.5276,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.449,
+        "y": 0.3608,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.555,
+        "y": 0.53,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.445,
+        "y": 0.53,
+        "z": -0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.56,
+        "y": 0.72,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.44,
+        "y": 0.718,
+        "z": -0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.562,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.438,
+        "y": 0.898,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.558,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.442,
+        "y": 0.914,
+        "z": 0.01,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.574,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.426,
+        "y": 0.923,
+        "z": -0.05,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Balanced Relaxed Standing",
+    "category": "standing",
+    "description": "Grounded shoulder-width stance with natural elbow micro-bend, clean arm-to-torso spacing, and straight posture.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.5,
+        "y": 0.155,
+        "z": -0.08,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.51,
+        "y": 0.14,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.52,
+        "y": 0.14,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.53,
+        "y": 0.141,
+        "z": -0.085,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.49,
+        "y": 0.14,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.48,
+        "y": 0.14,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.47,
+        "y": 0.141,
+        "z": -0.085,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.544,
+        "y": 0.15,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.456,
+        "y": 0.15,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.515,
+        "y": 0.175,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.485,
+        "y": 0.175,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.6,
+        "y": 0.265,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.4,
+        "y": 0.265,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.66,
+        "y": 0.395,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.34,
+        "y": 0.395,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.628,
+        "y": 0.52,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.372,
+        "y": 0.52,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.6296,
+        "y": 0.555,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.3704,
+        "y": 0.555,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.62096,
+        "y": 0.5595,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.37904,
+        "y": 0.5595,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.61416,
+        "y": 0.54,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.38584,
+        "y": 0.54,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.562,
+        "y": 0.525,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.438,
+        "y": 0.525,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.575,
+        "y": 0.715,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.425,
+        "y": 0.715,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.58,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.42,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.576,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.424,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.592,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.408,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Contrapposto Power Stance",
+    "category": "standing",
+    "description": "Confident hands-on-hips silhouette with weight shifted naturally and knees softly unlocked.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.5,
+        "y": 0.158,
+        "z": -0.09,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.51,
+        "y": 0.143,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.52,
+        "y": 0.143,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.53,
+        "y": 0.144,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.49,
+        "y": 0.143,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.48,
+        "y": 0.143,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.47,
+        "y": 0.144,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.544,
+        "y": 0.153,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.456,
+        "y": 0.153,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.515,
+        "y": 0.178,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.485,
+        "y": 0.178,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.598,
+        "y": 0.268,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.402,
+        "y": 0.266,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.69,
+        "y": 0.39,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.31,
+        "y": 0.39,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.575,
+        "y": 0.495,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.425,
+        "y": 0.495,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.56,
+        "y": 0.526,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.44,
+        "y": 0.526,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.5497,
+        "y": 0.5301,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.4503,
+        "y": 0.5301,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.5512,
+        "y": 0.5126,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.4488,
+        "y": 0.5126,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.56,
+        "y": 0.526,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.44,
+        "y": 0.524,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.572,
+        "y": 0.715,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.432,
+        "y": 0.718,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.578,
+        "y": 0.9,
+        "z": -0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.428,
+        "y": 0.9,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.574,
+        "y": 0.916,
+        "z": 0.0,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.432,
+        "y": 0.916,
+        "z": 0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.59,
+        "y": 0.925,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.416,
+        "y": 0.925,
+        "z": -0.03,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Runway Editorial S-Curve",
+    "category": "fashion",
+    "description": "Dynamic fashion silhouette with one hand poised on the hip, elongated spine, and subtle asymmetric leg line.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.498,
+        "y": 0.155,
+        "z": -0.1,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.508,
+        "y": 0.13973,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.518,
+        "y": 0.13954,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.528,
+        "y": 0.14036,
+        "z": -0.105,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.488,
+        "y": 0.14027,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.478,
+        "y": 0.14046,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.468,
+        "y": 0.14164,
+        "z": -0.105,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.542,
+        "y": 0.14908,
+        "z": -0.07,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.454,
+        "y": 0.15092,
+        "z": -0.07,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.513,
+        "y": 0.17463,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.483,
+        "y": 0.17537,
+        "z": -0.11,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.596,
+        "y": 0.268,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.404,
+        "y": 0.264,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.688,
+        "y": 0.388,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.348,
+        "y": 0.4,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.572,
+        "y": 0.495,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.375,
+        "y": 0.522,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.5568,
+        "y": 0.5264,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.3724,
+        "y": 0.5564,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.54648,
+        "y": 0.53054,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.38094,
+        "y": 0.56084,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.54808,
+        "y": 0.51284,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.38824,
+        "y": 0.54164,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.564,
+        "y": 0.522,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.442,
+        "y": 0.53,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.57,
+        "y": 0.716,
+        "z": -0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.455,
+        "y": 0.712,
+        "z": -0.06,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.568,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.44,
+        "y": 0.896,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.564,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.444,
+        "y": 0.912,
+        "z": -0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.58,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.428,
+        "y": 0.921,
+        "z": -0.08,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Structured Blazer Editorial",
+    "category": "fashion",
+    "description": "Polished fashion pose with clean shoulder framing, relaxed forearms, and balanced wide stance.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.5,
+        "y": 0.156,
+        "z": -0.09,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.51,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.52,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.53,
+        "y": 0.142,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.49,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.48,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.47,
+        "y": 0.142,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.544,
+        "y": 0.151,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.456,
+        "y": 0.151,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.515,
+        "y": 0.176,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.485,
+        "y": 0.176,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.602,
+        "y": 0.266,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.398,
+        "y": 0.266,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.665,
+        "y": 0.398,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.335,
+        "y": 0.398,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.625,
+        "y": 0.51,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.375,
+        "y": 0.51,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.625,
+        "y": 0.5424,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.375,
+        "y": 0.5424,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.6162,
+        "y": 0.54664,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.3838,
+        "y": 0.54664,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.6102,
+        "y": 0.52844,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.3898,
+        "y": 0.52844,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.558,
+        "y": 0.526,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.442,
+        "y": 0.526,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.58,
+        "y": 0.718,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.42,
+        "y": 0.718,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.592,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.408,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.588,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.412,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.604,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.396,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Natural Streetwear Casual",
+    "category": "casual",
+    "description": "Approachable everyday stance with one hand near pocket height, relaxed elbow bend, and easy shoulder line.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.502,
+        "y": 0.16,
+        "z": -0.09,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.512,
+        "y": 0.14527,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.522,
+        "y": 0.14546,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.532,
+        "y": 0.14664,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.492,
+        "y": 0.14473,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.482,
+        "y": 0.14454,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.472,
+        "y": 0.14536,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.546,
+        "y": 0.15592,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.458,
+        "y": 0.15408,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.517,
+        "y": 0.18037,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.487,
+        "y": 0.17963,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.598,
+        "y": 0.27,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.402,
+        "y": 0.27,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.654,
+        "y": 0.4,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.342,
+        "y": 0.402,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.588,
+        "y": 0.505,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.368,
+        "y": 0.528,
+        "z": -0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.5828,
+        "y": 0.536,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.3652,
+        "y": 0.5632,
+        "z": -0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.57348,
+        "y": 0.5401,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.37372,
+        "y": 0.56772,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.57008,
+        "y": 0.5226,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.38112,
+        "y": 0.54812,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.56,
+        "y": 0.53,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.44,
+        "y": 0.53,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.57,
+        "y": 0.72,
+        "z": -0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.432,
+        "y": 0.722,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.576,
+        "y": 0.9,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.426,
+        "y": 0.902,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.572,
+        "y": 0.916,
+        "z": 0.01,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.43,
+        "y": 0.918,
+        "z": 0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.588,
+        "y": 0.925,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.414,
+        "y": 0.927,
+        "z": -0.03,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Open Welcome Gesture",
+    "category": "casual",
+    "description": "Friendly open upper-body posture with arms comfortably clear of the torso and balanced grounded footing.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.5,
+        "y": 0.158,
+        "z": -0.08,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.51,
+        "y": 0.143,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.52,
+        "y": 0.143,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.53,
+        "y": 0.144,
+        "z": -0.085,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.49,
+        "y": 0.143,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.48,
+        "y": 0.143,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.47,
+        "y": 0.144,
+        "z": -0.085,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.544,
+        "y": 0.153,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.456,
+        "y": 0.153,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.515,
+        "y": 0.178,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.485,
+        "y": 0.178,
+        "z": -0.09,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.6,
+        "y": 0.268,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.4,
+        "y": 0.268,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.675,
+        "y": 0.392,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.325,
+        "y": 0.392,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.665,
+        "y": 0.515,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.335,
+        "y": 0.515,
+        "z": -0.04,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.671,
+        "y": 0.5496,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.329,
+        "y": 0.5496,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.6628,
+        "y": 0.55406,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.3372,
+        "y": 0.55406,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.6538,
+        "y": 0.53476,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.3462,
+        "y": 0.53476,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.56,
+        "y": 0.528,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.44,
+        "y": 0.528,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.572,
+        "y": 0.718,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.428,
+        "y": 0.718,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.578,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.422,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.574,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.426,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.59,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.41,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Athletic Ready Stance",
+    "category": "fitness",
+    "description": "Strong athletic posture with squared shoulders, active elbow flexion, and grounded shoulder-width leg alignment.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.5,
+        "y": 0.155,
+        "z": -0.09,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.51,
+        "y": 0.14,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.52,
+        "y": 0.14,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.53,
+        "y": 0.141,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.49,
+        "y": 0.14,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.48,
+        "y": 0.14,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.47,
+        "y": 0.141,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.544,
+        "y": 0.15,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.456,
+        "y": 0.15,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.515,
+        "y": 0.175,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.485,
+        "y": 0.175,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.605,
+        "y": 0.265,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.395,
+        "y": 0.265,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.68,
+        "y": 0.385,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.32,
+        "y": 0.385,
+        "z": 0.02,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.64,
+        "y": 0.485,
+        "z": -0.05,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.36,
+        "y": 0.485,
+        "z": -0.05,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.64,
+        "y": 0.515,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.36,
+        "y": 0.515,
+        "z": -0.05,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.6312,
+        "y": 0.519,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.3688,
+        "y": 0.519,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.6252,
+        "y": 0.502,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.3748,
+        "y": 0.502,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.56,
+        "y": 0.525,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.44,
+        "y": 0.525,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.585,
+        "y": 0.715,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.415,
+        "y": 0.715,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.595,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.405,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.591,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.409,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.607,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.393,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Golden Symmetry Baseline",
+    "category": "general",
+    "description": "Clean neutral photography reference pose with ideal vertical alignment, natural arm bend, and balanced symmetry.",
+    "image_path": "",
+    "keypoints": [
+      {
+        "index": 0,
+        "name": "nose",
+        "x": 0.5,
+        "y": 0.156,
+        "z": -0.09,
+        "visibility": 0.98
+      },
+      {
+        "index": 1,
+        "name": "left_eye_inner",
+        "x": 0.51,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 2,
+        "name": "left_eye",
+        "x": 0.52,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 3,
+        "name": "left_eye_outer",
+        "x": 0.53,
+        "y": 0.142,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 4,
+        "name": "right_eye_inner",
+        "x": 0.49,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 5,
+        "name": "right_eye",
+        "x": 0.48,
+        "y": 0.141,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 6,
+        "name": "right_eye_outer",
+        "x": 0.47,
+        "y": 0.142,
+        "z": -0.095,
+        "visibility": 0.94
+      },
+      {
+        "index": 7,
+        "name": "left_ear",
+        "x": 0.544,
+        "y": 0.151,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 8,
+        "name": "right_ear",
+        "x": 0.456,
+        "y": 0.151,
+        "z": -0.06,
+        "visibility": 0.94
+      },
+      {
+        "index": 9,
+        "name": "mouth_left",
+        "x": 0.515,
+        "y": 0.176,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 10,
+        "name": "mouth_right",
+        "x": 0.485,
+        "y": 0.176,
+        "z": -0.1,
+        "visibility": 0.94
+      },
+      {
+        "index": 11,
+        "name": "left_shoulder",
+        "x": 0.6,
+        "y": 0.266,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 12,
+        "name": "right_shoulder",
+        "x": 0.4,
+        "y": 0.266,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 13,
+        "name": "left_elbow",
+        "x": 0.656,
+        "y": 0.396,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 14,
+        "name": "right_elbow",
+        "x": 0.344,
+        "y": 0.396,
+        "z": 0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 15,
+        "name": "left_wrist",
+        "x": 0.618,
+        "y": 0.515,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 16,
+        "name": "right_wrist",
+        "x": 0.382,
+        "y": 0.515,
+        "z": -0.03,
+        "visibility": 0.98
+      },
+      {
+        "index": 17,
+        "name": "left_pinky",
+        "x": 0.6184,
+        "y": 0.5488,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 18,
+        "name": "right_pinky",
+        "x": 0.3816,
+        "y": 0.5488,
+        "z": -0.03,
+        "visibility": 0.94
+      },
+      {
+        "index": 19,
+        "name": "left_index",
+        "x": 0.60964,
+        "y": 0.55318,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 20,
+        "name": "right_index",
+        "x": 0.39036,
+        "y": 0.55318,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 21,
+        "name": "left_thumb",
+        "x": 0.60344,
+        "y": 0.53428,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 22,
+        "name": "right_thumb",
+        "x": 0.39656,
+        "y": 0.53428,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 23,
+        "name": "left_hip",
+        "x": 0.56,
+        "y": 0.526,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 24,
+        "name": "right_hip",
+        "x": 0.44,
+        "y": 0.526,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 25,
+        "name": "left_knee",
+        "x": 0.568,
+        "y": 0.716,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 26,
+        "name": "right_knee",
+        "x": 0.432,
+        "y": 0.716,
+        "z": -0.01,
+        "visibility": 0.98
+      },
+      {
+        "index": 27,
+        "name": "left_ankle",
+        "x": 0.57,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 28,
+        "name": "right_ankle",
+        "x": 0.43,
+        "y": 0.9,
+        "z": 0.0,
+        "visibility": 0.98
+      },
+      {
+        "index": 29,
+        "name": "left_heel",
+        "x": 0.566,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 30,
+        "name": "right_heel",
+        "x": 0.434,
+        "y": 0.916,
+        "z": 0.02,
+        "visibility": 0.94
+      },
+      {
+        "index": 31,
+        "name": "left_foot_index",
+        "x": 0.582,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      },
+      {
+        "index": 32,
+        "name": "right_foot_index",
+        "x": 0.418,
+        "y": 0.925,
+        "z": -0.04,
+        "visibility": 0.94
+      }
+    ]
+  }
+]

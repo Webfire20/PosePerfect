@@ -1,0 +1,21 @@
+{
+  "selected_model": "RandomForestRegressor",
+  "n_reference_poses": 25,
+  "n_samples": 2400,
+  "n_features": 22,
+  "train_samples": 1920,
+  "test_samples": 480,
+  "metrics": {
+    "RandomForestRegressor": {
+      "mae": 5.3680612565163655,
+      "rmse": 8.358358615408642,
+      "r2": 0.9410030727930923
+    },
+    "MLPRegressor": {
+      "mae": 6.2896500372873385,
+      "rmse": 8.59894580347596,
+      "r2": 0.937557854819932
+    }
+  },
+  "model_path": "C:\\Users\\hp\\OneDrive\\Desktop\\ML Project\\backend\\saved_models\\pose_evaluator_rf.joblib"
+}
